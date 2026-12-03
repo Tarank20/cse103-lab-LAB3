@@ -1,3 +1,16 @@
 __pycache__/
 *.pyc
 .env
+# Virtual environments
+venv/
+.venv/
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python cache
+*.pyo
